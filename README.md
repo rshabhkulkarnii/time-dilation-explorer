@@ -1,5 +1,3 @@
-I'll analyze the entire codebase of the time-dilation-explorer repository to create a comprehensive README. Let me start by exploring the repository structure and code.Now let me explore the repository structure and source files:Now I have a complete understanding of the repository. Let me create a professional README based on the actual codebase.
-
 # Time Dilation Explorer
 
 An interactive web application that visualizes and explains Einstein's special relativity through engaging simulations and real-world evidence. Learn how time moves slower the faster you move—and see it happen in real-time.
