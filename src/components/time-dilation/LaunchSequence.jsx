@@ -1,6 +1,6 @@
 import { useEffect, useState, useRef } from 'react'
 import AgingFigure from './AgingFigure'
-import FlippingCalendar from './FlippingCalender'
+import FlippingCalendar from './FlippingCalendar'
 
 function ShipTrail({ progress }) {
   const width = 280
